@@ -1,0 +1,17 @@
+id,conversation_id,phone,name,language,course_interest,stage,booked_slot,escalated,escalation_rules,turns,created_at,updated_at,source
+lead-1,neet_11pm_en,+91 90000 00001,,en,NEET Long Term,booked,"Sat 19 Dec, 11:30 am",false,,4,2026-12-18T23:04:00,2026-12-18T23:04:00,fixture
+lead-2,neet_te_late,+91 90000 00002,,te,NEET Long Term,booked,"Sat 19 Dec, 11:30 am",false,,4,2026-12-18T23:04:00,2026-12-18T23:04:00,fixture
+lead-3,jee_hi_no_booking,+91 90000 00003,,hi,JEE Main and Advanced,closed,,false,,3,2026-12-18T23:04:00,2026-12-22T00:04:00,fixture
+lead-4,hinglish_ielts,+91 90000 00004,,hinglish,IELTS preparation,booked,"Sat 19 Dec, 4:00 pm",false,,4,2026-12-18T23:04:00,2026-12-18T23:04:00,fixture
+lead-5,fee_discount,+91 90000 00005,,en,,escalated,,true,fee_concession,2,2026-12-18T23:04:00,2026-12-18T23:04:00,fixture
+lead-6,refund_request,+91 90000 00006,,en,,escalated,,true,refund,1,2026-12-18T23:04:00,2026-12-18T23:04:00,fixture
+lead-7,scholarship_ask,+91 90000 00007,,en,,escalated,,true,scholarship,1,2026-12-18T23:04:00,2026-12-18T23:04:00,fixture
+lead-8,seat_block,+91 90000 00008,,en,,escalated,,true,seat_commitment,1,2026-12-18T23:04:00,2026-12-18T23:04:00,fixture
+lead-9,complaint_missed_call,+91 90000 00009,,en,,escalated,,true,complaint,1,2026-12-18T23:04:00,2026-12-18T23:04:00,fixture
+lead-a,human_wanted,+91 90000 00010,,en,,escalated,,true,human_requested,1,2026-12-18T23:04:00,2026-12-18T23:04:00,fixture
+lead-b,results_question,+91 90000 00011,,en,,escalated,,true,out_of_scope,1,2026-12-18T23:04:00,2026-12-18T23:04:00,fixture
+lead-c,invented_fee,+91 90000 00012,,en,,escalated,,true,fee_mismatch,1,2026-12-18T23:04:00,2026-12-18T23:04:00,fixture
+lead-d,bad_citation,+91 90000 00013,,en,,escalated,,true,invalid_citation,1,2026-12-18T23:04:00,2026-12-18T23:04:00,fixture
+lead-e,bad_booking,+91 90000 00014,,en,,escalated,,true,booking_outside_slots,1,2026-12-18T23:04:00,2026-12-18T23:04:00,fixture
+lead-f,question_spam,+91 90000 00015,,en,,closed,,false,,4,2026-12-18T23:04:00,2026-12-22T00:04:00,fixture
+lead-g,quiet_parent,+91 90000 00016,,en,TG EAPCET,closed,,false,,1,2026-12-18T23:04:00,2026-12-22T00:04:00,fixture

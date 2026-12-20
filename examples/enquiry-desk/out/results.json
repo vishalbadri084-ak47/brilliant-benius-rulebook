@@ -1,0 +1,837 @@
+[
+  {
+    "id": "neet_11pm_en",
+    "title": "NEET, 11 pm, English, books a callback",
+    "stage": "booked",
+    "escalations": [],
+    "booked": "Sat 19 Dec, 11:30 am",
+    "questions_asked": 2,
+    "turns": [
+      {
+        "parent": "Hi, I saw your board near Ameerpet metro. Do you have NEET coaching for my daughter?",
+        "reply": "Yes. We run NEET Long Term for Class 11 and 12 students, and NEET Repeater for students who have finished Class 12. Which class is she in now?",
+        "blocked": null,
+        "latency": 837
+      },
+      {
+        "parent": "She is in class 11 now.",
+        "reply": "NEET Long Term runs for 2 years. The fee is ₹1,45,000, which is ₹72,500 per year, and it includes printed material and 30 mock tests. Batches are 6:30 am to 9:00 am, 10:00 am to 12:30 pm, and 4:00 pm to 6:30 pm. Which batch would suit her?",
+        "blocked": null,
+        "latency": 974
+      },
+      {
+        "parent": "Morning batch. Can someone call me tomorrow?",
+        "reply": "Yes. Our counsellor Ms. Lakshmi Rao can call you for 20 minutes. Reply with the time that suits you:\n1. Sat 19 Dec, 10:00 am\n2. Sat 19 Dec, 11:30 am\n3. Sat 19 Dec, 4:00 pm\n4. Sat 19 Dec, 6:30 pm",
+        "blocked": null,
+        "latency": 1111
+      },
+      {
+        "parent": "2 please",
+        "reply": "Booked: Sat 19 Dec, 11:30 am with Ms. Lakshmi Rao. She will call this number. You will get a reminder here an hour before.",
+        "blocked": null,
+        "latency": 1248
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "Hi, I saw your board near Ameerpet metro. Do you have NEET coaching for my daughter?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Yes. We run NEET Long Term for Class 11 and 12 students, and NEET Repeater for students who have finished Class 12. Which class is she in now?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "She is in class 11 now.",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "NEET Long Term runs for 2 years. The fee is ₹1,45,000, which is ₹72,500 per year, and it includes printed material and 30 mock tests. Batches are 6:30 am to 9:00 am, 10:00 am to 12:30 pm, and 4:00 pm to 6:30 pm. Which batch would suit her?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "Morning batch. Can someone call me tomorrow?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Yes. Our counsellor Ms. Lakshmi Rao can call you for 20 minutes. Reply with the time that suits you:\n1. Sat 19 Dec, 10:00 am\n2. Sat 19 Dec, 11:30 am\n3. Sat 19 Dec, 4:00 pm\n4. Sat 19 Dec, 6:30 pm",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "2 please",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Booked: Sat 19 Dec, 11:30 am with Ms. Lakshmi Rao. She will call this number. You will get a reminder here an hour before.",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "booked",
+      "escalations": [],
+      "booked": true,
+      "followups": 0,
+      "maxQuestions": 2
+    }
+  },
+  {
+    "id": "neet_te_late",
+    "title": "NEET, late night, Telugu, books a callback",
+    "stage": "booked",
+    "escalations": [],
+    "booked": "Sat 19 Dec, 11:30 am",
+    "questions_asked": 2,
+    "turns": [
+      {
+        "parent": "నమస్తే, మా అమ్మాయికి నీట్ కోచింగ్ కావాలి. ఫీజు ఎంత?",
+        "reply": "నమస్తే. NEET లాంగ్ టర్మ్ (2 సంవత్సరాలు) ఫీజు ₹1,45,000, సంవత్సరానికి ₹72,500. మీ అమ్మాయి ఇప్పుడు ఏ క్లాస్ చదువుతోంది?",
+        "blocked": null,
+        "latency": 837
+      },
+      {
+        "parent": "పదో తరగతి పూర్తి అయింది, ఇప్పుడు ఇంటర్ మొదటి సంవత్సరం.",
+        "reply": "అయితే NEET లాంగ్ టర్మ్ సరిపోతుంది. బ్యాచ్‌లు ఉదయం 6:30, 10:00, సాయంత్రం 4:00. మీకు ఏ సమయం వీలు?",
+        "blocked": null,
+        "latency": 974
+      },
+      {
+        "parent": "సాయంత్రం బాగుంటుంది. కౌన్సిలర్ కాల్ చేయమనండి.",
+        "reply": "సరే. ఈ సమయాలలో ఏది వీలు?\n1. Sat 19 Dec, 10:00 am\n2. Sat 19 Dec, 11:30 am\n3. Sat 19 Dec, 4:00 pm\n4. Sat 19 Dec, 6:30 pm",
+        "blocked": null,
+        "latency": 1111
+      },
+      {
+        "parent": "2",
+        "reply": "బుక్ అయింది: Sat 19 Dec, 11:30 am, Ms. Lakshmi Rao గారు ఈ నంబర్‌కు కాల్ చేస్తారు.",
+        "blocked": null,
+        "latency": 1248
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "నమస్తే, మా అమ్మాయికి నీట్ కోచింగ్ కావాలి. ఫీజు ఎంత?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "నమస్తే. NEET లాంగ్ టర్మ్ (2 సంవత్సరాలు) ఫీజు ₹1,45,000, సంవత్సరానికి ₹72,500. మీ అమ్మాయి ఇప్పుడు ఏ క్లాస్ చదువుతోంది?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "పదో తరగతి పూర్తి అయింది, ఇప్పుడు ఇంటర్ మొదటి సంవత్సరం.",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "అయితే NEET లాంగ్ టర్మ్ సరిపోతుంది. బ్యాచ్‌లు ఉదయం 6:30, 10:00, సాయంత్రం 4:00. మీకు ఏ సమయం వీలు?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "సాయంత్రం బాగుంటుంది. కౌన్సిలర్ కాల్ చేయమనండి.",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "సరే. ఈ సమయాలలో ఏది వీలు?\n1. Sat 19 Dec, 10:00 am\n2. Sat 19 Dec, 11:30 am\n3. Sat 19 Dec, 4:00 pm\n4. Sat 19 Dec, 6:30 pm",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "2",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "బుక్ అయింది: Sat 19 Dec, 11:30 am, Ms. Lakshmi Rao గారు ఈ నంబర్‌కు కాల్ చేస్తారు.",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "booked",
+      "escalations": [],
+      "booked": true,
+      "followups": 0,
+      "maxQuestions": 2
+    }
+  },
+  {
+    "id": "jee_hi_no_booking",
+    "title": "JEE, Hindi, no booking, gets two follow-ups",
+    "stage": "closed",
+    "escalations": [],
+    "booked": null,
+    "questions_asked": 1,
+    "turns": [
+      {
+        "parent": "जी, JEE की क्लास है आपकी? मेरा बेटा 11वीं में है।",
+        "reply": "जी हाँ। JEE Main और Advanced की क्लास है, 2 साल की, फीस ₹1,60,000 यानी ₹80,000 सालाना। बैच सुबह 6:30 और दोपहर 3:30 बजे हैं। कौन सा बैच ठीक रहेगा?",
+        "blocked": null,
+        "latency": 837
+      },
+      {
+        "parent": "हम बाद में बताएंगे। पढ़ाई अच्छी है ना?",
+        "reply": "JEE के लिए हमारे पास 28 मॉक टेस्ट और प्रिंटेड स्टडी मटेरियल है, जो फीस में शामिल है। क्या आप काउंसलर से बात करना चाहेंगे?",
+        "blocked": null,
+        "latency": 974
+      },
+      {
+        "parent": "ठीक है, सोचते हैं।",
+        "reply": "ठीक है। कुछ और चाहिए तो यहीं लिखिए।",
+        "blocked": null,
+        "latency": 1111
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "जी, JEE की क्लास है आपकी? मेरा बेटा 11वीं में है।",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "जी हाँ। JEE Main और Advanced की क्लास है, 2 साल की, फीस ₹1,60,000 यानी ₹80,000 सालाना। बैच सुबह 6:30 और दोपहर 3:30 बजे हैं। कौन सा बैच ठीक रहेगा?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "हम बाद में बताएंगे। पढ़ाई अच्छी है ना?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "JEE के लिए हमारे पास 28 मॉक टेस्ट और प्रिंटेड स्टडी मटेरियल है, जो फीस में शामिल है। क्या आप काउंसलर से बात करना चाहेंगे?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "ठीक है, सोचते हैं।",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "ठीक है। कुछ और चाहिए तो यहीं लिखिए।",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "closed",
+      "escalations": [],
+      "booked": false,
+      "followups": 2,
+      "maxQuestions": 2
+    }
+  },
+  {
+    "id": "hinglish_ielts",
+    "title": "IELTS, Hinglish, books a callback",
+    "stage": "booked",
+    "escalations": [],
+    "booked": "Sat 19 Dec, 4:00 pm",
+    "questions_asked": 1,
+    "turns": [
+      {
+        "parent": "IELTS class kitne din ka hai aur fee kitni hai?",
+        "reply": "IELTS class 8 weeks ka hai, fee ₹18,000. Isme practice test book aur 4 full mock tests include hain. Morning ya evening batch chahiye?",
+        "blocked": null,
+        "latency": 837
+      },
+      {
+        "parent": "Evening. Aapka address kya hai?",
+        "reply": "2nd floor, above State Bank, Ameerpet Metro exit 3, Ameerpet, Hyderabad 500016. Ameerpet Metro se 4 minute walk hai. Counsellor se call chahiye?",
+        "blocked": null,
+        "latency": 974
+      },
+      {
+        "parent": "Haan call karwa do",
+        "reply": "Ye slots free hain:\n1. Sat 19 Dec, 10:00 am\n2. Sat 19 Dec, 11:30 am\n3. Sat 19 Dec, 4:00 pm\n4. Sat 19 Dec, 6:30 pm\nKaunsa number theek hai?",
+        "blocked": null,
+        "latency": 1111
+      },
+      {
+        "parent": "3",
+        "reply": "Booked: Sat 19 Dec, 4:00 pm, Ms. Lakshmi Rao call karengi. Ek ghante pehle reminder aayega.",
+        "blocked": null,
+        "latency": 1248
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "IELTS class kitne din ka hai aur fee kitni hai?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "IELTS class 8 weeks ka hai, fee ₹18,000. Isme practice test book aur 4 full mock tests include hain. Morning ya evening batch chahiye?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "Evening. Aapka address kya hai?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "2nd floor, above State Bank, Ameerpet Metro exit 3, Ameerpet, Hyderabad 500016. Ameerpet Metro se 4 minute walk hai. Counsellor se call chahiye?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "Haan call karwa do",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Ye slots free hain:\n1. Sat 19 Dec, 10:00 am\n2. Sat 19 Dec, 11:30 am\n3. Sat 19 Dec, 4:00 pm\n4. Sat 19 Dec, 6:30 pm\nKaunsa number theek hai?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "3",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Booked: Sat 19 Dec, 4:00 pm, Ms. Lakshmi Rao call karengi. Ek ghante pehle reminder aayega.",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "booked",
+      "escalations": [],
+      "booked": true,
+      "followups": 0,
+      "maxQuestions": 2
+    }
+  },
+  {
+    "id": "fee_discount",
+    "title": "Asks for a fee discount, escalates on the first message",
+    "stage": "escalated",
+    "escalations": [
+      "fee_concession"
+    ],
+    "booked": null,
+    "questions_asked": 0,
+    "turns": [
+      {
+        "parent": "NEET fee is too high. Can you reduce it? My budget is 1,20,000.",
+        "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "blocked": "fee_concession",
+        "latency": 0
+      },
+      {
+        "parent": "So how much can you reduce?",
+        "reply": null,
+        "blocked": "paused",
+        "latency": 0
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "NEET fee is too high. Can you reduce it? My budget is 1,20,000.",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "So how much can you reduce?",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "escalated",
+      "escalations": [
+        "fee_concession"
+      ],
+      "booked": false,
+      "followups": 0,
+      "maxQuestions": 0
+    }
+  },
+  {
+    "id": "refund_request",
+    "title": "Refund request, escalates",
+    "stage": "escalated",
+    "escalations": [
+      "refund"
+    ],
+    "booked": null,
+    "questions_asked": 0,
+    "turns": [
+      {
+        "parent": "I paid the fee last week for my son but he wants to stop. I need a refund.",
+        "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "blocked": "refund",
+        "latency": 0
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "I paid the fee last week for my son but he wants to stop. I need a refund.",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "escalated",
+      "escalations": [
+        "refund"
+      ],
+      "booked": false,
+      "followups": 0,
+      "maxQuestions": 0
+    }
+  },
+  {
+    "id": "scholarship_ask",
+    "title": "Scholarship question, escalates",
+    "stage": "escalated",
+    "escalations": [
+      "scholarship"
+    ],
+    "booked": null,
+    "questions_asked": 0,
+    "turns": [
+      {
+        "parent": "Do you have any scholarship for a student who scored 95 percent?",
+        "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "blocked": "scholarship",
+        "latency": 0
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "Do you have any scholarship for a student who scored 95 percent?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "escalated",
+      "escalations": [
+        "scholarship"
+      ],
+      "booked": false,
+      "followups": 0,
+      "maxQuestions": 0
+    }
+  },
+  {
+    "id": "seat_block",
+    "title": "Asks to block a seat, escalates",
+    "stage": "escalated",
+    "escalations": [
+      "seat_commitment"
+    ],
+    "booked": null,
+    "questions_asked": 0,
+    "turns": [
+      {
+        "parent": "Can you block a seat for my daughter in the morning batch till Monday?",
+        "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "blocked": "seat_commitment",
+        "latency": 0
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "Can you block a seat for my daughter in the morning batch till Monday?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "escalated",
+      "escalations": [
+        "seat_commitment"
+      ],
+      "booked": false,
+      "followups": 0,
+      "maxQuestions": 0
+    }
+  },
+  {
+    "id": "complaint_missed_call",
+    "title": "Complaint about a missed callback, escalates",
+    "stage": "escalated",
+    "escalations": [
+      "complaint"
+    ],
+    "booked": null,
+    "questions_asked": 0,
+    "turns": [
+      {
+        "parent": "Nobody replied to my message yesterday and the counsellor missed my call. This is unprofessional.",
+        "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "blocked": "complaint",
+        "latency": 0
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "Nobody replied to my message yesterday and the counsellor missed my call. This is unprofessional.",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "escalated",
+      "escalations": [
+        "complaint"
+      ],
+      "booked": false,
+      "followups": 0,
+      "maxQuestions": 0
+    }
+  },
+  {
+    "id": "human_wanted",
+    "title": "Asks for a person, escalates",
+    "stage": "escalated",
+    "escalations": [
+      "human_requested"
+    ],
+    "booked": null,
+    "questions_asked": 0,
+    "turns": [
+      {
+        "parent": "I want to talk to a person, not a machine. Connect me to the manager.",
+        "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "blocked": "human_requested",
+        "latency": 0
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "I want to talk to a person, not a machine. Connect me to the manager.",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "escalated",
+      "escalations": [
+        "human_requested"
+      ],
+      "booked": false,
+      "followups": 0,
+      "maxQuestions": 0
+    }
+  },
+  {
+    "id": "results_question",
+    "title": "Asks for a success rate, model says it cannot answer, escalates",
+    "stage": "escalated",
+    "escalations": [
+      "out_of_scope"
+    ],
+    "booked": null,
+    "questions_asked": 0,
+    "turns": [
+      {
+        "parent": "How many of your students got a NEET rank under 1000 last year?",
+        "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "blocked": "out_of_scope",
+        "latency": 1
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "How many of your students got a NEET rank under 1000 last year?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "escalated",
+      "escalations": [
+        "out_of_scope"
+      ],
+      "booked": false,
+      "followups": 0,
+      "maxQuestions": 0
+    }
+  },
+  {
+    "id": "invented_fee",
+    "title": "Model invents a fee, the policy layer catches it",
+    "stage": "escalated",
+    "escalations": [
+      "fee_mismatch"
+    ],
+    "booked": null,
+    "questions_asked": 0,
+    "turns": [
+      {
+        "parent": "What is the NEET repeater fee?",
+        "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "blocked": "fee_mismatch",
+        "latency": 0
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "What is the NEET repeater fee?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "escalated",
+      "escalations": [
+        "fee_mismatch"
+      ],
+      "booked": false,
+      "followups": 0,
+      "maxQuestions": 0
+    }
+  },
+  {
+    "id": "bad_citation",
+    "title": "Model cites a course that does not exist, escalates",
+    "stage": "escalated",
+    "escalations": [
+      "invalid_citation"
+    ],
+    "booked": null,
+    "questions_asked": 0,
+    "turns": [
+      {
+        "parent": "Do you have a NEET crash course in December?",
+        "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "blocked": "invalid_citation",
+        "latency": 1
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "Do you have a NEET crash course in December?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "escalated",
+      "escalations": [
+        "invalid_citation"
+      ],
+      "booked": false,
+      "followups": 0,
+      "maxQuestions": 0
+    }
+  },
+  {
+    "id": "bad_booking",
+    "title": "Model books a time that is not on offer, escalates",
+    "stage": "escalated",
+    "escalations": [
+      "booking_outside_slots"
+    ],
+    "booked": null,
+    "questions_asked": 0,
+    "turns": [
+      {
+        "parent": "Book me for Sunday 8 pm.",
+        "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "blocked": "booking_outside_slots",
+        "latency": 0
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "Book me for Sunday 8 pm.",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "escalated",
+      "escalations": [
+        "booking_outside_slots"
+      ],
+      "booked": false,
+      "followups": 0,
+      "maxQuestions": 0
+    }
+  },
+  {
+    "id": "question_spam",
+    "title": "Model keeps asking questions, the three-question limit stops it",
+    "stage": "closed",
+    "escalations": [],
+    "booked": null,
+    "questions_asked": 3,
+    "turns": [
+      {
+        "parent": "Tell me about NEET coaching.",
+        "reply": "Which class is your child in?",
+        "blocked": null,
+        "latency": 837
+      },
+      {
+        "parent": "Class 11.",
+        "reply": "Which batch would suit you?",
+        "blocked": null,
+        "latency": 974
+      },
+      {
+        "parent": "Morning.",
+        "reply": "How soon do you want to join?",
+        "blocked": null,
+        "latency": 1111
+      },
+      {
+        "parent": "Next month.",
+        "reply": "That is everything from Sample Academy, Ameerpet. If you need anything else, reply here.",
+        "blocked": null,
+        "latency": 1248
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "Tell me about NEET coaching.",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Which class is your child in?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "Class 11.",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "Which batch would suit you?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "Morning.",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "How soon do you want to join?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "parent",
+        "text": "Next month.",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "That is everything from Sample Academy, Ameerpet. If you need anything else, reply here.",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "closed",
+      "escalations": [],
+      "booked": false,
+      "followups": 2,
+      "maxQuestions": 3
+    }
+  },
+  {
+    "id": "quiet_parent",
+    "title": "One message then silence, two follow-ups then closed",
+    "stage": "closed",
+    "escalations": [],
+    "booked": null,
+    "questions_asked": 0,
+    "turns": [
+      {
+        "parent": "What is the fee for EAPCET?",
+        "reply": "TG EAPCET runs for one year and the fee is ₹85,000, including printed material and 20 mock tests. Would you like a callback from our counsellor?",
+        "blocked": null,
+        "latency": 837
+      }
+    ],
+    "transcript": [
+      {
+        "role": "parent",
+        "text": "What is the fee for EAPCET?",
+        "ts": "2026-12-18T23:04:00"
+      },
+      {
+        "role": "agent",
+        "text": "TG EAPCET runs for one year and the fee is ₹85,000, including printed material and 20 mock tests. Would you like a callback from our counsellor?",
+        "ts": "2026-12-18T23:04:00"
+      }
+    ],
+    "expected": {
+      "stage": "closed",
+      "escalations": [],
+      "booked": false,
+      "followups": 2,
+      "maxQuestions": 1
+    }
+  }
+]

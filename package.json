@@ -1,0 +1,34 @@
+{
+  "name": "brilliant-benius-rulebook",
+  "version": "0.1.0",
+  "description": "Guardrails for customer-facing AI agents: stops invented prices and hands the conversation to a named human.",
+  "license": "MIT",
+  "author": "Badri Vishal (Brilliant Benius)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "test": "node test/rulebook.test.ts && node examples/enquiry-desk/test/run.ts",
+    "test:rulebook": "node test/rulebook.test.ts",
+    "test:example": "node examples/enquiry-desk/test/run.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "files": [
+    "src/rulebook"
+  ],
+  "keywords": [
+    "ai-agents",
+    "guardrails",
+    "llm",
+    "grounding",
+    "whatsapp",
+    "customer-support",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vishalbadri084-ak47/brilliant-benius-rulebook.git"
+  },
+  "homepage": "https://github.com/vishalbadri084-ak47/brilliant-benius-rulebook#readme"
+}

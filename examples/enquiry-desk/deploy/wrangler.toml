@@ -1,0 +1,16 @@
+name = "enquiry-desk"
+main = "worker.ts"
+compatibility_date = "2026-12-01"
+
+# Free plan. KV holds conversations, leads and the event log.
+[[kv_namespaces]]
+binding = "STATE"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[triggers]
+# follow-ups and the digest, twice an hour
+crons = ["*/30 * * * *"]
+
+[vars]
+ALLOWED_ORIGIN = "https://files.instinct.com"
+GEMINI_MODEL = "gemini-2.5-flash"

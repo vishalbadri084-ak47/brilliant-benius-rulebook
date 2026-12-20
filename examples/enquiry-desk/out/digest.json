@@ -1,0 +1,271 @@
+{
+  "since": "2026-12-18T22:00:00",
+  "new_leads": 16,
+  "total_leads": 16,
+  "booked": [
+    {
+      "name": "parent",
+      "phone": "+91 90000 00001",
+      "course": "NEET Long Term",
+      "slot": "Sat 19 Dec, 11:30 am"
+    },
+    {
+      "name": "parent",
+      "phone": "+91 90000 00002",
+      "course": "NEET Long Term",
+      "slot": "Sat 19 Dec, 11:30 am"
+    },
+    {
+      "name": "parent",
+      "phone": "+91 90000 00004",
+      "course": "IELTS preparation",
+      "slot": "Sat 19 Dec, 4:00 pm"
+    }
+  ],
+  "escalated": [
+    {
+      "id": "lead-5",
+      "conversationId": "fee_discount",
+      "phone": "+91 90000 00005",
+      "language": "en",
+      "answers": {},
+      "stage": "escalated",
+      "escalated": true,
+      "escalationRules": [
+        "fee_concession"
+      ],
+      "turns": 2,
+      "createdAt": "2026-12-18T23:04:00",
+      "updatedAt": "2026-12-18T23:04:00",
+      "source": "fixture"
+    },
+    {
+      "id": "lead-6",
+      "conversationId": "refund_request",
+      "phone": "+91 90000 00006",
+      "language": "en",
+      "answers": {},
+      "stage": "escalated",
+      "escalated": true,
+      "escalationRules": [
+        "refund"
+      ],
+      "turns": 1,
+      "createdAt": "2026-12-18T23:04:00",
+      "updatedAt": "2026-12-18T23:04:00",
+      "source": "fixture"
+    },
+    {
+      "id": "lead-7",
+      "conversationId": "scholarship_ask",
+      "phone": "+91 90000 00007",
+      "language": "en",
+      "answers": {},
+      "stage": "escalated",
+      "escalated": true,
+      "escalationRules": [
+        "scholarship"
+      ],
+      "turns": 1,
+      "createdAt": "2026-12-18T23:04:00",
+      "updatedAt": "2026-12-18T23:04:00",
+      "source": "fixture"
+    },
+    {
+      "id": "lead-8",
+      "conversationId": "seat_block",
+      "phone": "+91 90000 00008",
+      "language": "en",
+      "answers": {},
+      "stage": "escalated",
+      "escalated": true,
+      "escalationRules": [
+        "seat_commitment"
+      ],
+      "turns": 1,
+      "createdAt": "2026-12-18T23:04:00",
+      "updatedAt": "2026-12-18T23:04:00",
+      "source": "fixture"
+    },
+    {
+      "id": "lead-9",
+      "conversationId": "complaint_missed_call",
+      "phone": "+91 90000 00009",
+      "language": "en",
+      "answers": {},
+      "stage": "escalated",
+      "escalated": true,
+      "escalationRules": [
+        "complaint"
+      ],
+      "turns": 1,
+      "createdAt": "2026-12-18T23:04:00",
+      "updatedAt": "2026-12-18T23:04:00",
+      "source": "fixture"
+    },
+    {
+      "id": "lead-a",
+      "conversationId": "human_wanted",
+      "phone": "+91 90000 00010",
+      "language": "en",
+      "answers": {},
+      "stage": "escalated",
+      "escalated": true,
+      "escalationRules": [
+        "human_requested"
+      ],
+      "turns": 1,
+      "createdAt": "2026-12-18T23:04:00",
+      "updatedAt": "2026-12-18T23:04:00",
+      "source": "fixture"
+    },
+    {
+      "id": "lead-b",
+      "conversationId": "results_question",
+      "phone": "+91 90000 00011",
+      "language": "en",
+      "answers": {},
+      "stage": "escalated",
+      "escalated": true,
+      "escalationRules": [
+        "out_of_scope"
+      ],
+      "turns": 1,
+      "createdAt": "2026-12-18T23:04:00",
+      "updatedAt": "2026-12-18T23:04:00",
+      "source": "fixture"
+    },
+    {
+      "id": "lead-c",
+      "conversationId": "invented_fee",
+      "phone": "+91 90000 00012",
+      "language": "en",
+      "answers": {},
+      "stage": "escalated",
+      "escalated": true,
+      "escalationRules": [
+        "fee_mismatch"
+      ],
+      "turns": 1,
+      "createdAt": "2026-12-18T23:04:00",
+      "updatedAt": "2026-12-18T23:04:00",
+      "source": "fixture"
+    },
+    {
+      "id": "lead-d",
+      "conversationId": "bad_citation",
+      "phone": "+91 90000 00013",
+      "language": "en",
+      "answers": {},
+      "stage": "escalated",
+      "escalated": true,
+      "escalationRules": [
+        "invalid_citation"
+      ],
+      "turns": 1,
+      "createdAt": "2026-12-18T23:04:00",
+      "updatedAt": "2026-12-18T23:04:00",
+      "source": "fixture"
+    },
+    {
+      "id": "lead-e",
+      "conversationId": "bad_booking",
+      "phone": "+91 90000 00014",
+      "language": "en",
+      "answers": {},
+      "stage": "escalated",
+      "escalated": true,
+      "escalationRules": [
+        "booking_outside_slots"
+      ],
+      "turns": 1,
+      "createdAt": "2026-12-18T23:04:00",
+      "updatedAt": "2026-12-18T23:04:00",
+      "source": "fixture"
+    }
+  ],
+  "unanswered": [
+    {
+      "conversation_id": "fee_discount",
+      "phone": "+91 90000 00005",
+      "rule": "fee_concession",
+      "label": "Fee concession or negotiation",
+      "question": "So how much can you reduce?",
+      "at": "2026-12-18T23:04:00"
+    },
+    {
+      "conversation_id": "refund_request",
+      "phone": "+91 90000 00006",
+      "rule": "refund",
+      "label": "Refund or cancellation of admission",
+      "question": "I paid the fee last week for my son but he wants to stop. I need a refund.",
+      "at": "2026-12-18T23:04:00"
+    },
+    {
+      "conversation_id": "scholarship_ask",
+      "phone": "+91 90000 00007",
+      "rule": "scholarship",
+      "label": "Scholarship or free seat",
+      "question": "Do you have any scholarship for a student who scored 95 percent?",
+      "at": "2026-12-18T23:04:00"
+    },
+    {
+      "conversation_id": "seat_block",
+      "phone": "+91 90000 00008",
+      "rule": "seat_commitment",
+      "label": "Admission or seat commitment",
+      "question": "Can you block a seat for my daughter in the morning batch till Monday?",
+      "at": "2026-12-18T23:04:00"
+    },
+    {
+      "conversation_id": "complaint_missed_call",
+      "phone": "+91 90000 00009",
+      "rule": "complaint",
+      "label": "Complaint or missed callback",
+      "question": "Nobody replied to my message yesterday and the counsellor missed my call. This is unprofessional.",
+      "at": "2026-12-18T23:04:00"
+    },
+    {
+      "conversation_id": "human_wanted",
+      "phone": "+91 90000 00010",
+      "rule": "human_requested",
+      "label": "Asked for a person",
+      "question": "I want to talk to a person, not a machine. Connect me to the manager.",
+      "at": "2026-12-18T23:04:00"
+    },
+    {
+      "conversation_id": "results_question",
+      "phone": "+91 90000 00011",
+      "rule": "out_of_scope",
+      "label": "Question outside the knowledge base",
+      "question": "How many of your students got a NEET rank under 1000 last year?",
+      "at": "2026-12-18T23:04:00"
+    },
+    {
+      "conversation_id": "invented_fee",
+      "phone": "+91 90000 00012",
+      "rule": "fee_mismatch",
+      "label": "Fee not in the knowledge base",
+      "question": "What is the NEET repeater fee?",
+      "at": "2026-12-18T23:04:00"
+    },
+    {
+      "conversation_id": "bad_citation",
+      "phone": "+91 90000 00013",
+      "rule": "invalid_citation",
+      "label": "Unverifiable citation",
+      "question": "Do you have a NEET crash course in December?",
+      "at": "2026-12-18T23:04:00"
+    },
+    {
+      "conversation_id": "bad_booking",
+      "phone": "+91 90000 00014",
+      "rule": "booking_outside_slots",
+      "label": "Booking outside the offered slots",
+      "question": "Book me for Sunday 8 pm.",
+      "at": "2026-12-18T23:04:00"
+    }
+  ],
+  "p50_latency_ms": 974,
+  "p95_latency_ms": 1248
+}

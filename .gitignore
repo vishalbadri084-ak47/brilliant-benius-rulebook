@@ -1,0 +1,18 @@
+# dependencies (there are none; this is here so nobody commits some)
+node_modules/
+
+# secrets: keys live in the host's secret store, never in the repo
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+secrets*
+*.p12
+
+# tooling
+.wrangler/
+.DS_Store
+
+# note: examples/enquiry-desk/out/ is committed on purpose. It is the fixture
+# run's own output, which is what makes the claims in the README checkable.

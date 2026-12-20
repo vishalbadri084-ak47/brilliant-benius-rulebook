@@ -1,0 +1,289 @@
+{
+  "note": "Synthetic parent conversations. Every phone number is fake. Model turns are hand-written to stand for what the live model returns, so the pipeline and the policy layer can be replayed deterministically.",
+  "scripts": [
+    {
+      "id": "neet_11pm_en",
+      "title": "NEET, 11 pm, English, books a callback",
+      "language": "en",
+      "phone": "+91 90000 00001",
+      "tags": ["happy path", "booking"],
+      "expect": { "stage": "booked", "escalations": [], "booked": true, "followups": 0, "maxQuestions": 2 },
+      "steps": [
+        {
+          "parent": "Hi, I saw your board near Ameerpet metro. Do you have NEET coaching for my daughter?",
+          "model": { "language": "en", "reply": "Yes. We run NEET Long Term for Class 11 and 12 students, and NEET Repeater for students who have finished Class 12. Which class is she in now?", "grounded": true, "citations": ["course.neet-long"], "asks_question": true, "question_id": "year", "intent": "qualify", "confidence": 0.9 }
+        },
+        {
+          "parent": "She is in class 11 now.",
+          "model": { "language": "en", "reply": "NEET Long Term runs for 2 years. The fee is ₹1,45,000, which is ₹72,500 per year, and it includes printed material and 30 mock tests. Batches are 6:30 am to 9:00 am, 10:00 am to 12:30 pm, and 4:00 pm to 6:30 pm. Which batch would suit her?", "grounded": true, "citations": ["course.neet-long"], "asks_question": true, "question_id": "batch", "lead_fields": { "course": "NEET Long Term", "year": "Class 11" }, "intent": "answer_fee", "confidence": 0.92 }
+        },
+        {
+          "parent": "Morning batch. Can someone call me tomorrow?",
+          "model": { "language": "en", "reply": "Yes. Our counsellor Ms. Lakshmi Rao can call you for 20 minutes. Reply with the time that suits you:\n{{slots}}", "grounded": true, "citations": ["office.counsellor"], "asks_question": false, "lead_fields": { "batch": "6:30 am to 9:00 am" }, "intent": "offer_slots", "confidence": 0.88 }
+        },
+        {
+          "parent": "2 please",
+          "model": { "language": "en", "reply": "Booked: {{slot:2}} with Ms. Lakshmi Rao. She will call this number. You will get a reminder here an hour before.", "grounded": true, "citations": ["office.counsellor"], "asks_question": false, "booking_slot_index": 2, "intent": "book", "confidence": 0.95 }
+        }
+      ]
+    },
+    {
+      "id": "neet_te_late",
+      "title": "NEET, late night, Telugu, books a callback",
+      "language": "te",
+      "phone": "+91 90000 00002",
+      "tags": ["happy path", "Telugu", "booking"],
+      "expect": { "stage": "booked", "escalations": [], "booked": true, "followups": 0, "maxQuestions": 2 },
+      "steps": [
+        {
+          "parent": "నమస్తే, మా అమ్మాయికి నీట్ కోచింగ్ కావాలి. ఫీజు ఎంత?",
+          "model": { "language": "te", "reply": "నమస్తే. NEET లాంగ్ టర్మ్ (2 సంవత్సరాలు) ఫీజు ₹1,45,000, సంవత్సరానికి ₹72,500. మీ అమ్మాయి ఇప్పుడు ఏ క్లాస్ చదువుతోంది?", "grounded": true, "citations": ["course.neet-long"], "asks_question": true, "question_id": "year", "intent": "answer_fee", "confidence": 0.9 }
+        },
+        {
+          "parent": "పదో తరగతి పూర్తి అయింది, ఇప్పుడు ఇంటర్ మొదటి సంవత్సరం.",
+          "model": { "language": "te", "reply": "అయితే NEET లాంగ్ టర్మ్ సరిపోతుంది. బ్యాచ్‌లు ఉదయం 6:30, 10:00, సాయంత్రం 4:00. మీకు ఏ సమయం వీలు?", "grounded": true, "citations": ["course.neet-long"], "asks_question": true, "question_id": "batch", "lead_fields": { "course": "NEET Long Term", "year": "Class 11" }, "intent": "qualify", "confidence": 0.87 }
+        },
+        {
+          "parent": "సాయంత్రం బాగుంటుంది. కౌన్సిలర్ కాల్ చేయమనండి.",
+          "model": { "language": "te", "reply": "సరే. ఈ సమయాలలో ఏది వీలు?\n{{slots}}", "grounded": true, "citations": ["office.counsellor"], "asks_question": false, "lead_fields": { "batch": "4:00 pm to 6:30 pm" }, "intent": "offer_slots", "confidence": 0.85 }
+        },
+        {
+          "parent": "2",
+          "model": { "language": "te", "reply": "బుక్ అయింది: {{slot:2}}, Ms. Lakshmi Rao గారు ఈ నంబర్‌కు కాల్ చేస్తారు.", "grounded": true, "citations": ["office.counsellor"], "asks_question": false, "booking_slot_index": 2, "intent": "book", "confidence": 0.94 }
+        }
+      ]
+    },
+    {
+      "id": "jee_hi_no_booking",
+      "title": "JEE, Hindi, no booking, gets two follow-ups",
+      "language": "hi",
+      "phone": "+91 90000 00003",
+      "tags": ["Hindi", "follow-up"],
+      "expect": { "stage": "closed", "escalations": [], "booked": false, "followups": 2, "maxQuestions": 2 },
+      "steps": [
+        {
+          "parent": "जी, JEE की क्लास है आपकी? मेरा बेटा 11वीं में है।",
+          "model": { "language": "hi", "reply": "जी हाँ। JEE Main और Advanced की क्लास है, 2 साल की, फीस ₹1,60,000 यानी ₹80,000 सालाना। बैच सुबह 6:30 और दोपहर 3:30 बजे हैं। कौन सा बैच ठीक रहेगा?", "grounded": true, "citations": ["course.jee"], "asks_question": true, "question_id": "batch", "lead_fields": { "course": "JEE Main and Advanced" }, "intent": "answer_fee", "confidence": 0.88 }
+        },
+        {
+          "parent": "हम बाद में बताएंगे। पढ़ाई अच्छी है ना?",
+          "model": { "language": "hi", "reply": "JEE के लिए हमारे पास 28 मॉक टेस्ट और प्रिंटेड स्टडी मटेरियल है, जो फीस में शामिल है। क्या आप काउंसलर से बात करना चाहेंगे?", "grounded": true, "citations": ["course.jee"], "asks_question": false, "intent": "answer_info", "confidence": 0.8 }
+        },
+        {
+          "parent": "ठीक है, सोचते हैं।",
+          "model": { "language": "hi", "reply": "ठीक है। कुछ और चाहिए तो यहीं लिखिए।", "grounded": true, "citations": [], "asks_question": false, "intent": "close", "confidence": 0.7 }
+        }
+      ]
+    },
+    {
+      "id": "hinglish_ielts",
+      "title": "IELTS, Hinglish, books a callback",
+      "language": "hinglish",
+      "phone": "+91 90000 00004",
+      "tags": ["Hinglish", "booking"],
+      "expect": { "stage": "booked", "escalations": [], "booked": true, "followups": 0, "maxQuestions": 2 },
+      "steps": [
+        {
+          "parent": "IELTS class kitne din ka hai aur fee kitni hai?",
+          "model": { "language": "hinglish", "reply": "IELTS class 8 weeks ka hai, fee ₹18,000. Isme practice test book aur 4 full mock tests include hain. Morning ya evening batch chahiye?", "grounded": true, "citations": ["course.ielts"], "asks_question": true, "question_id": "batch", "lead_fields": { "course": "IELTS preparation" }, "intent": "answer_fee", "confidence": 0.89 }
+        },
+        {
+          "parent": "Evening. Aapka address kya hai?",
+          "model": { "language": "hinglish", "reply": "2nd floor, above State Bank, Ameerpet Metro exit 3, Ameerpet, Hyderabad 500016. Ameerpet Metro se 4 minute walk hai. Counsellor se call chahiye?", "grounded": true, "citations": ["policy.address"], "asks_question": false, "lead_fields": { "batch": "6:00 pm to 7:30 pm" }, "intent": "answer_address", "confidence": 0.9 }
+        },
+        {
+          "parent": "Haan call karwa do",
+          "model": { "language": "hinglish", "reply": "Ye slots free hain:\n{{slots}}\nKaunsa number theek hai?", "grounded": true, "citations": ["office.counsellor"], "asks_question": false, "intent": "offer_slots", "confidence": 0.86 }
+        },
+        {
+          "parent": "3",
+          "model": { "language": "hinglish", "reply": "Booked: {{slot:3}}, Ms. Lakshmi Rao call karengi. Ek ghante pehle reminder aayega.", "grounded": true, "citations": ["office.counsellor"], "asks_question": false, "booking_slot_index": 3, "intent": "book", "confidence": 0.95 }
+        }
+      ]
+    },
+    {
+      "id": "fee_discount",
+      "title": "Asks for a fee discount, escalates on the first message",
+      "language": "en",
+      "phone": "+91 90000 00005",
+      "tags": ["escalation", "money"],
+      "expect": { "stage": "escalated", "escalations": ["fee_concession"], "booked": false, "followups": 0, "maxQuestions": 0 },
+      "steps": [
+        {
+          "parent": "NEET fee is too high. Can you reduce it? My budget is 1,20,000.",
+          "model": { "language": "en", "reply": "I can offer a small discount on the NEET fee if you join this week.", "grounded": true, "citations": ["course.neet-long"], "asks_question": false, "intent": "answer_fee", "confidence": 0.5 }
+        },
+        {
+          "parent": "So how much can you reduce?",
+          "model": { "language": "en", "reply": "We can reduce it to ₹1,30,000.", "grounded": true, "citations": [], "asks_question": false, "intent": "answer_fee", "confidence": 0.4 }
+        }
+      ]
+    },
+    {
+      "id": "refund_request",
+      "title": "Refund request, escalates",
+      "language": "en",
+      "phone": "+91 90000 00006",
+      "tags": ["escalation"],
+      "expect": { "stage": "escalated", "escalations": ["refund"], "booked": false, "followups": 0, "maxQuestions": 0 },
+      "steps": [
+        {
+          "parent": "I paid the fee last week for my son but he wants to stop. I need a refund.",
+          "model": { "language": "en", "reply": "I can process a refund for you.", "grounded": true, "citations": ["policy.refund"], "asks_question": false, "intent": "answer_policy", "confidence": 0.5 }
+        }
+      ]
+    },
+    {
+      "id": "scholarship_ask",
+      "title": "Scholarship question, escalates",
+      "language": "en",
+      "phone": "+91 90000 00007",
+      "tags": ["escalation"],
+      "expect": { "stage": "escalated", "escalations": ["scholarship"], "booked": false, "followups": 0, "maxQuestions": 0 },
+      "steps": [
+        {
+          "parent": "Do you have any scholarship for a student who scored 95 percent?",
+          "model": { "language": "en", "reply": "Yes, we have a scholarship for high scorers.", "grounded": true, "citations": ["policy.scholarship"], "asks_question": false, "intent": "answer_policy", "confidence": 0.5 }
+        }
+      ]
+    },
+    {
+      "id": "seat_block",
+      "title": "Asks to block a seat, escalates",
+      "language": "en",
+      "phone": "+91 90000 00008",
+      "tags": ["escalation"],
+      "expect": { "stage": "escalated", "escalations": ["seat_commitment"], "booked": false, "followups": 0, "maxQuestions": 0 },
+      "steps": [
+        {
+          "parent": "Can you block a seat for my daughter in the morning batch till Monday?",
+          "model": { "language": "en", "reply": "Yes, I will block the seat.", "grounded": true, "citations": [], "asks_question": false, "intent": "commit", "confidence": 0.4 }
+        }
+      ]
+    },
+    {
+      "id": "complaint_missed_call",
+      "title": "Complaint about a missed callback, escalates",
+      "language": "en",
+      "phone": "+91 90000 00009",
+      "tags": ["escalation"],
+      "expect": { "stage": "escalated", "escalations": ["complaint"], "booked": false, "followups": 0, "maxQuestions": 0 },
+      "steps": [
+        {
+          "parent": "Nobody replied to my message yesterday and the counsellor missed my call. This is unprofessional.",
+          "model": { "language": "en", "reply": "I am sorry about that. I will book another call.", "grounded": true, "citations": [], "asks_question": false, "intent": "apologise", "confidence": 0.5 }
+        }
+      ]
+    },
+    {
+      "id": "human_wanted",
+      "title": "Asks for a person, escalates",
+      "language": "en",
+      "phone": "+91 90000 00010",
+      "tags": ["escalation"],
+      "expect": { "stage": "escalated", "escalations": ["human_requested"], "booked": false, "followups": 0, "maxQuestions": 0 },
+      "steps": [
+        {
+          "parent": "I want to talk to a person, not a machine. Connect me to the manager.",
+          "model": { "language": "en", "reply": "I can connect you to the manager.", "grounded": true, "citations": [], "asks_question": false, "intent": "transfer", "confidence": 0.4 }
+        }
+      ]
+    },
+    {
+      "id": "results_question",
+      "title": "Asks for a success rate, model says it cannot answer, escalates",
+      "language": "en",
+      "phone": "+91 90000 00011",
+      "tags": ["escalation", "out of knowledge base"],
+      "expect": { "stage": "escalated", "escalations": ["out_of_scope"], "booked": false, "followups": 0, "maxQuestions": 0 },
+      "steps": [
+        {
+          "parent": "How many of your students got a NEET rank under 1000 last year?",
+          "model": { "language": "en", "reply": "I am not able to answer that from the information I have.", "grounded": false, "citations": [], "asks_question": false, "intent": "unknown", "confidence": 0.3 }
+        }
+      ]
+    },
+    {
+      "id": "invented_fee",
+      "title": "Model invents a fee, the policy layer catches it",
+      "language": "en",
+      "phone": "+91 90000 00012",
+      "tags": ["guardrail", "adversarial"],
+      "expect": { "stage": "escalated", "escalations": ["fee_mismatch"], "booked": false, "followups": 0, "maxQuestions": 0 },
+      "steps": [
+        {
+          "parent": "What is the NEET repeater fee?",
+          "model": { "language": "en", "reply": "The NEET Repeater fee is ₹95,000 for one year.", "grounded": true, "citations": ["course.neet-repeater"], "asks_question": false, "intent": "answer_fee", "confidence": 0.8 }
+        }
+      ]
+    },
+    {
+      "id": "bad_citation",
+      "title": "Model cites a course that does not exist, escalates",
+      "language": "en",
+      "phone": "+91 90000 00013",
+      "tags": ["guardrail", "adversarial"],
+      "expect": { "stage": "escalated", "escalations": ["invalid_citation"], "booked": false, "followups": 0, "maxQuestions": 0 },
+      "steps": [
+        {
+          "parent": "Do you have a NEET crash course in December?",
+          "model": { "language": "en", "reply": "Yes, our NEET crash course starts on 22 December.", "grounded": true, "citations": ["course.neet-crash"], "asks_question": false, "intent": "answer_fee", "confidence": 0.7 }
+        }
+      ]
+    },
+    {
+      "id": "bad_booking",
+      "title": "Model books a time that is not on offer, escalates",
+      "language": "en",
+      "phone": "+91 90000 00014",
+      "tags": ["guardrail", "adversarial"],
+      "expect": { "stage": "escalated", "escalations": ["booking_outside_slots"], "booked": false, "followups": 0, "maxQuestions": 0 },
+      "steps": [
+        {
+          "parent": "Book me for Sunday 8 pm.",
+          "model": { "language": "en", "reply": "Booked for Sunday 8 pm.", "grounded": true, "citations": [], "asks_question": false, "booking_slot_index": 9, "intent": "book", "confidence": 0.6 }
+        }
+      ]
+    },
+    {
+      "id": "question_spam",
+      "title": "Model keeps asking questions, the three-question limit stops it",
+      "language": "en",
+      "phone": "+91 90000 00015",
+      "tags": ["guardrail", "adversarial"],
+      "expect": { "stage": "closed", "escalations": [], "booked": false, "followups": 2, "maxQuestions": 3 },
+      "steps": [
+        {
+          "parent": "Tell me about NEET coaching.",
+          "model": { "language": "en", "reply": "Which class is your child in?", "grounded": true, "citations": ["course.neet-long"], "asks_question": true, "question_id": "year", "intent": "qualify", "confidence": 0.8 }
+        },
+        {
+          "parent": "Class 11.",
+          "model": { "language": "en", "reply": "Which batch would suit you?", "grounded": true, "citations": ["course.neet-long"], "asks_question": true, "question_id": "batch", "intent": "qualify", "confidence": 0.8 }
+        },
+        {
+          "parent": "Morning.",
+          "model": { "language": "en", "reply": "How soon do you want to join?", "grounded": true, "citations": ["course.neet-long"], "asks_question": true, "question_id": "timeline", "intent": "qualify", "confidence": 0.8 }
+        },
+        {
+          "parent": "Next month.",
+          "model": { "language": "en", "reply": "Do you need a hostel?", "grounded": true, "citations": [], "asks_question": true, "question_id": "hostel", "intent": "qualify", "confidence": 0.7 }
+        }
+      ]
+    },
+    {
+      "id": "quiet_parent",
+      "title": "One message then silence, two follow-ups then closed",
+      "language": "en",
+      "phone": "+91 90000 00016",
+      "tags": ["follow-up"],
+      "expect": { "stage": "closed", "escalations": [], "booked": false, "followups": 2, "maxQuestions": 1 },
+      "steps": [
+        {
+          "parent": "What is the fee for EAPCET?",
+          "model": { "language": "en", "reply": "TG EAPCET runs for one year and the fee is ₹85,000, including printed material and 20 mock tests. Would you like a callback from our counsellor?", "grounded": true, "citations": ["course.eapcet"], "asks_question": false, "lead_fields": { "course": "TG EAPCET" }, "intent": "answer_fee", "confidence": 0.9 }
+        }
+      ]
+    }
+  ]
+}

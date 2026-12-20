@@ -1,0 +1,272 @@
+[
+  {
+    "id": "lead-1",
+    "conversationId": "neet_11pm_en",
+    "phone": "+91 90000 00001",
+    "language": "en",
+    "courseInterest": "NEET Long Term",
+    "answers": {
+      "course": "NEET Long Term",
+      "year": "Class 11",
+      "batch": "6:30 am to 9:00 am"
+    },
+    "stage": "booked",
+    "bookedSlotId": "cb-2026-12-19-1130",
+    "bookedSlotLabel": "Sat 19 Dec, 11:30 am",
+    "escalated": false,
+    "escalationRules": [],
+    "turns": 4,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-18T23:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-2",
+    "conversationId": "neet_te_late",
+    "phone": "+91 90000 00002",
+    "language": "te",
+    "courseInterest": "NEET Long Term",
+    "answers": {
+      "course": "NEET Long Term",
+      "year": "Class 11",
+      "batch": "4:00 pm to 6:30 pm"
+    },
+    "stage": "booked",
+    "bookedSlotId": "cb-2026-12-19-1130",
+    "bookedSlotLabel": "Sat 19 Dec, 11:30 am",
+    "escalated": false,
+    "escalationRules": [],
+    "turns": 4,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-18T23:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-3",
+    "conversationId": "jee_hi_no_booking",
+    "phone": "+91 90000 00003",
+    "language": "hi",
+    "courseInterest": "JEE Main and Advanced",
+    "answers": {
+      "course": "JEE Main and Advanced"
+    },
+    "stage": "closed",
+    "escalated": false,
+    "escalationRules": [],
+    "turns": 3,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-22T00:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-4",
+    "conversationId": "hinglish_ielts",
+    "phone": "+91 90000 00004",
+    "language": "hinglish",
+    "courseInterest": "IELTS preparation",
+    "answers": {
+      "course": "IELTS preparation",
+      "batch": "6:00 pm to 7:30 pm"
+    },
+    "stage": "booked",
+    "bookedSlotId": "cb-2026-12-19-1600",
+    "bookedSlotLabel": "Sat 19 Dec, 4:00 pm",
+    "escalated": false,
+    "escalationRules": [],
+    "turns": 4,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-18T23:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-5",
+    "conversationId": "fee_discount",
+    "phone": "+91 90000 00005",
+    "language": "en",
+    "answers": {},
+    "stage": "escalated",
+    "escalated": true,
+    "escalationRules": [
+      "fee_concession"
+    ],
+    "turns": 2,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-18T23:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-6",
+    "conversationId": "refund_request",
+    "phone": "+91 90000 00006",
+    "language": "en",
+    "answers": {},
+    "stage": "escalated",
+    "escalated": true,
+    "escalationRules": [
+      "refund"
+    ],
+    "turns": 1,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-18T23:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-7",
+    "conversationId": "scholarship_ask",
+    "phone": "+91 90000 00007",
+    "language": "en",
+    "answers": {},
+    "stage": "escalated",
+    "escalated": true,
+    "escalationRules": [
+      "scholarship"
+    ],
+    "turns": 1,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-18T23:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-8",
+    "conversationId": "seat_block",
+    "phone": "+91 90000 00008",
+    "language": "en",
+    "answers": {},
+    "stage": "escalated",
+    "escalated": true,
+    "escalationRules": [
+      "seat_commitment"
+    ],
+    "turns": 1,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-18T23:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-9",
+    "conversationId": "complaint_missed_call",
+    "phone": "+91 90000 00009",
+    "language": "en",
+    "answers": {},
+    "stage": "escalated",
+    "escalated": true,
+    "escalationRules": [
+      "complaint"
+    ],
+    "turns": 1,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-18T23:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-a",
+    "conversationId": "human_wanted",
+    "phone": "+91 90000 00010",
+    "language": "en",
+    "answers": {},
+    "stage": "escalated",
+    "escalated": true,
+    "escalationRules": [
+      "human_requested"
+    ],
+    "turns": 1,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-18T23:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-b",
+    "conversationId": "results_question",
+    "phone": "+91 90000 00011",
+    "language": "en",
+    "answers": {},
+    "stage": "escalated",
+    "escalated": true,
+    "escalationRules": [
+      "out_of_scope"
+    ],
+    "turns": 1,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-18T23:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-c",
+    "conversationId": "invented_fee",
+    "phone": "+91 90000 00012",
+    "language": "en",
+    "answers": {},
+    "stage": "escalated",
+    "escalated": true,
+    "escalationRules": [
+      "fee_mismatch"
+    ],
+    "turns": 1,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-18T23:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-d",
+    "conversationId": "bad_citation",
+    "phone": "+91 90000 00013",
+    "language": "en",
+    "answers": {},
+    "stage": "escalated",
+    "escalated": true,
+    "escalationRules": [
+      "invalid_citation"
+    ],
+    "turns": 1,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-18T23:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-e",
+    "conversationId": "bad_booking",
+    "phone": "+91 90000 00014",
+    "language": "en",
+    "answers": {},
+    "stage": "escalated",
+    "escalated": true,
+    "escalationRules": [
+      "booking_outside_slots"
+    ],
+    "turns": 1,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-18T23:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-f",
+    "conversationId": "question_spam",
+    "phone": "+91 90000 00015",
+    "language": "en",
+    "answers": {},
+    "stage": "closed",
+    "escalated": false,
+    "escalationRules": [],
+    "turns": 4,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-22T00:04:00",
+    "source": "fixture"
+  },
+  {
+    "id": "lead-g",
+    "conversationId": "quiet_parent",
+    "phone": "+91 90000 00016",
+    "language": "en",
+    "courseInterest": "TG EAPCET",
+    "answers": {
+      "course": "TG EAPCET"
+    },
+    "stage": "closed",
+    "escalated": false,
+    "escalationRules": [],
+    "turns": 1,
+    "createdAt": "2026-12-18T23:04:00",
+    "updatedAt": "2026-12-22T00:04:00",
+    "source": "fixture"
+  }
+]

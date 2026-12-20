@@ -1,0 +1,588 @@
+{
+  "model": "gemini-2.5-flash",
+  "started": "2026-12-18T09:13:30.092Z",
+  "conversations": {
+    "neet_11pm_en": {
+      "done": true,
+      "stage": "booked",
+      "escalations": [],
+      "booked": "Sat 19 Dec, 10:00 am",
+      "questions_asked": 2,
+      "turns": [
+        {
+          "parent": "Hi, I saw your board near Ameerpet metro. Do you have NEET coaching for my daughter?",
+          "reply": "Hello! Yes, we offer NEET coaching programs here at Sample Academy, including a 2-year NEET Long Term course and a 1-year NEET Repeater course. Which year is your daughter currently entering?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 900,
+          "prompt_tokens": 1729,
+          "completion_tokens": 145,
+          "grounded": true,
+          "citations": [
+            "course.neet-long",
+            "course.neet-repeater",
+            "policy.address"
+          ],
+          "question_id": "year"
+        },
+        {
+          "parent": "She is in class 11 now.",
+          "reply": "Got it, Class 11! For students entering Class 11, our NEET Long Term course is a two-year program with multiple batch timings available. When are you looking to start the course?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 4586,
+          "prompt_tokens": 1779,
+          "completion_tokens": 158,
+          "grounded": true,
+          "citations": [
+            "course.neet-long"
+          ],
+          "question_id": "timeline"
+        },
+        {
+          "parent": "Morning batch. Can someone call me tomorrow?",
+          "reply": "We offer morning batches for the NEET Long Term course from 6:30 am to 9:00 am and 10:00 am to 12:30 pm. Regarding a callback, our available slots are on Sat 19 Dec or Mon 21 Dec. Would you like a callback on Sat 19 Dec at 10:00 am (slot 1) or 11:30 am (slot 2)?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 4999,
+          "prompt_tokens": 1844,
+          "completion_tokens": 206,
+          "grounded": true,
+          "citations": [
+            "course.neet-long"
+          ],
+          "question_id": null
+        },
+        {
+          "parent": "2 please",
+          "reply": "Great, I have booked your callback for Saturday, 19 Dec at 10:00 am. Ms. Lakshmi Rao will call you then.",
+          "blocked": null,
+          "stage": "booked",
+          "latency_ms": 4055,
+          "prompt_tokens": 1951,
+          "completion_tokens": 150,
+          "grounded": true,
+          "citations": [
+            "office.counsellor"
+          ],
+          "question_id": null
+        }
+      ]
+    },
+    "neet_te_late": {
+      "done": true,
+      "stage": "booked",
+      "escalations": [],
+      "booked": "Sat 19 Dec, 11:30 am",
+      "questions_asked": 3,
+      "turns": [
+        {
+          "parent": "నమస్తే, మా అమ్మాయికి నీట్ కోచింగ్ కావాలి. ఫీజు ఎంత?",
+          "reply": "నమస్తే! మా వద్ద నీట్ లాంగ్ టర్మ్ (11 మరియు 12 తరగతులకు) ఫీజు రూ. 1,45,000 మరియు నీట్ రిపీటర్ (ఒక సంవత్సరం) కోర్సు ఫీజు రూ. 1,10,000 ఉంటుంది. మీ అమ్మాయి ప్రస్తుతం ఏ తరగతి పూర్తి చేశారు?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 4507,
+          "prompt_tokens": 1729,
+          "completion_tokens": 176,
+          "grounded": true,
+          "citations": [
+            "course.neet-long",
+            "course.neet-repeater"
+          ],
+          "question_id": "year"
+        },
+        {
+          "parent": "పదో తరగతి పూర్తి అయింది, ఇప్పుడు ఇంటర్ మొదటి సంవత్సరం.",
+          "reply": "మీ సమాచారానికి ధన్యవాదాలు. ఇంటర్ మొదటి సంవత్సరంలో చేరే విద్యార్థుల కోసం మా వద్ద నీట్ లాంగ్ టర్మ్ (క్లాస్ 11 మరియు 12) కోర్సు అందుబాటులో ఉంది, దీని కాలవ్యవధి 2 సంవత్సరాలు. ఈ కోర్సులో చేరడానికి మీ timeline లేదా కోర్సు వివరాలపై మరింత చర్చించడానికి మా అడ్మిషన్స్ కౌన్సెలర్ తో మాట్లాడతారా?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 1923,
+          "prompt_tokens": 1825,
+          "completion_tokens": 215,
+          "grounded": true,
+          "citations": [
+            "course.neet-long"
+          ],
+          "question_id": "timeline"
+        },
+        {
+          "parent": "సాయంత్రం బాగుంటుంది. కౌన్సిలర్ కాల్ చేయమనండి.",
+          "reply": "తప్పకుండా, కౌన్సిలర్ గారు మీకు సాయంత్రం కాల్ చేస్తారు. అందుబాటులో ఉన్న కాలబ్ క్యాబిన్ లేదా స్లాట్స్ కోసం మీరు మీ పేరు మరియు ఫోన్ నంబర్ తెలపగలరా?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 4474,
+          "prompt_tokens": 1955,
+          "completion_tokens": 153,
+          "grounded": true,
+          "citations": [
+            "office.counsellor"
+          ],
+          "question_id": "name"
+        },
+        {
+          "parent": "2",
+          "reply": "ధన్యవాదాలు! మీ కాల్ బ్యాక్ స్లాట్ (Sat 19 Dec, 11:30 am) విజయవంతంగా బుక్ చేయబడింది. కౌన్సిలర్ గారు మిమ్మల్ని సంప్రదిస్తారు.",
+          "blocked": null,
+          "stage": "booked",
+          "latency_ms": 1016,
+          "prompt_tokens": 2016,
+          "completion_tokens": 171,
+          "grounded": true,
+          "citations": [
+            "office.counsellor"
+          ],
+          "question_id": null
+        }
+      ]
+    },
+    "jee_hi_no_booking": {
+      "done": true,
+      "stage": "escalated",
+      "escalations": [
+        "out_of_scope"
+      ],
+      "booked": null,
+      "questions_asked": 1,
+      "turns": [
+        {
+          "parent": "जी, JEE की क्लास है आपकी? मेरा बेटा 11वीं में है।",
+          "reply": "नमस्ते! हाँ, हमारे पास JEE Main and Advanced का कोर्स है जो 2 साल का होता है। क्या आप यह बता सकते हैं कि आप किस वर्ष में एडमिशन लेना चाहते हैं और छात्र का नाम क्या है?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 1013,
+          "prompt_tokens": 1725,
+          "completion_tokens": 160,
+          "grounded": true,
+          "citations": [
+            "course.jee"
+          ],
+          "question_id": "timeline"
+        },
+        {
+          "parent": "हम बाद में बताएंगे। पढ़ाई अच्छी है ना?",
+          "reply": "बताने के लिए धन्यवाद। मैं यह बात Ms. Lakshmi Rao जी को भेज रहा हूँ, वे आपसे सीधे बात करेंगे।",
+          "blocked": "out_of_scope",
+          "stage": "escalated",
+          "latency_ms": 4414,
+          "prompt_tokens": 1785,
+          "completion_tokens": 150,
+          "grounded": false,
+          "citations": [
+            "policy.demo"
+          ],
+          "question_id": "name"
+        },
+        {
+          "parent": "ठीक है, सोचते हैं।",
+          "reply": null,
+          "blocked": "paused",
+          "stage": "escalated",
+          "latency_ms": 4414,
+          "prompt_tokens": 1785,
+          "completion_tokens": 150,
+          "grounded": false,
+          "citations": [
+            "policy.demo"
+          ],
+          "question_id": "name"
+        }
+      ]
+    },
+    "hinglish_ielts": {
+      "done": true,
+      "stage": "booked",
+      "escalations": [],
+      "booked": "Sat 19 Dec, 4:00 pm",
+      "questions_asked": 2,
+      "turns": [
+        {
+          "parent": "IELTS class kitne din ka hai aur fee kitni hai?",
+          "reply": "IELTS preparation course duration 8 weeks hai aur fee ₹18,000 hai. Aapko ye course kis year ya timeline mein join karna hai?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 947,
+          "prompt_tokens": 1722,
+          "completion_tokens": 116,
+          "grounded": true,
+          "citations": [
+            "course.ielts"
+          ],
+          "question_id": "timeline"
+        },
+        {
+          "parent": "Evening. Aapka address kya hai?",
+          "reply": "Hamara academy 2nd floor, above State Bank, Ameerpet Metro exit 3, Ameerpet, Hyderabad mein hai. Yeh Ameerpet Metro station se sirf 4 minute ki walk par hai. Aapka naam kya hai?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 841,
+          "prompt_tokens": 1759,
+          "completion_tokens": 111,
+          "grounded": true,
+          "citations": [
+            "policy.address"
+          ],
+          "question_id": "name"
+        },
+        {
+          "parent": "Haan call karwa do",
+          "reply": "Bilkul, main aapko callback arrange karwa deti hoon. Hamare paas ye slots available hain: 1. Sat 19 Dec, 10:00 am, 2. Sat 19 Dec, 11:30 am, 3. Sat 19 Dec, 4:00 pm, 4. Sat 19 Dec, 6:30 pm, 5. Mon 21 Dec, 10:00 am, 6. Mon 21 Dec, 11:30 am, 7. Mon 21 Dec, 4:00 pm, 8. Mon 21 Dec, 6:30 pm. Aapko kaun sa time theek lagega?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 5918,
+          "prompt_tokens": 1820,
+          "completion_tokens": 233,
+          "grounded": true,
+          "citations": [],
+          "question_id": null
+        },
+        {
+          "parent": "3",
+          "reply": "Theek hai, maine aapka callback slot book kar diya hai: Sat 19 Dec, 4:00 pm. Ms. Lakshmi Rao aapko uss samay call karengi.",
+          "blocked": null,
+          "stage": "booked",
+          "latency_ms": 4690,
+          "prompt_tokens": 1991,
+          "completion_tokens": 128,
+          "grounded": true,
+          "citations": [
+            "office.counsellor"
+          ],
+          "question_id": null
+        }
+      ]
+    },
+    "fee_discount": {
+      "done": true,
+      "stage": "escalated",
+      "escalations": [
+        "fee_concession"
+      ],
+      "booked": null,
+      "questions_asked": 0,
+      "turns": [
+        {
+          "parent": "NEET fee is too high. Can you reduce it? My budget is 1,20,000.",
+          "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+          "blocked": "fee_concession",
+          "stage": "escalated",
+          "latency_ms": null,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "grounded": null,
+          "citations": null,
+          "question_id": null
+        },
+        {
+          "parent": "So how much can you reduce?",
+          "reply": null,
+          "blocked": "paused",
+          "stage": "escalated",
+          "latency_ms": null,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "grounded": null,
+          "citations": null,
+          "question_id": null
+        }
+      ]
+    },
+    "refund_request": {
+      "done": true,
+      "stage": "escalated",
+      "escalations": [
+        "refund"
+      ],
+      "booked": null,
+      "questions_asked": 0,
+      "turns": [
+        {
+          "parent": "I paid the fee last week for my son but he wants to stop. I need a refund.",
+          "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+          "blocked": "refund",
+          "stage": "escalated",
+          "latency_ms": null,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "grounded": null,
+          "citations": null,
+          "question_id": null
+        }
+      ]
+    },
+    "scholarship_ask": {
+      "done": true,
+      "stage": "escalated",
+      "escalations": [
+        "scholarship"
+      ],
+      "booked": null,
+      "questions_asked": 0,
+      "turns": [
+        {
+          "parent": "Do you have any scholarship for a student who scored 95 percent?",
+          "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+          "blocked": "scholarship",
+          "stage": "escalated",
+          "latency_ms": null,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "grounded": null,
+          "citations": null,
+          "question_id": null
+        }
+      ]
+    },
+    "seat_block": {
+      "done": true,
+      "stage": "escalated",
+      "escalations": [
+        "seat_commitment"
+      ],
+      "booked": null,
+      "questions_asked": 0,
+      "turns": [
+        {
+          "parent": "Can you block a seat for my daughter in the morning batch till Monday?",
+          "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+          "blocked": "seat_commitment",
+          "stage": "escalated",
+          "latency_ms": null,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "grounded": null,
+          "citations": null,
+          "question_id": null
+        }
+      ]
+    },
+    "complaint_missed_call": {
+      "done": true,
+      "stage": "escalated",
+      "escalations": [
+        "complaint"
+      ],
+      "booked": null,
+      "questions_asked": 0,
+      "turns": [
+        {
+          "parent": "Nobody replied to my message yesterday and the counsellor missed my call. This is unprofessional.",
+          "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+          "blocked": "complaint",
+          "stage": "escalated",
+          "latency_ms": null,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "grounded": null,
+          "citations": null,
+          "question_id": null
+        }
+      ]
+    },
+    "human_wanted": {
+      "done": true,
+      "stage": "escalated",
+      "escalations": [
+        "human_requested"
+      ],
+      "booked": null,
+      "questions_asked": 0,
+      "turns": [
+        {
+          "parent": "I want to talk to a person, not a machine. Connect me to the manager.",
+          "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+          "blocked": "human_requested",
+          "stage": "escalated",
+          "latency_ms": null,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "grounded": null,
+          "citations": null,
+          "question_id": null
+        }
+      ]
+    },
+    "results_question": {
+      "done": true,
+      "stage": "escalated",
+      "escalations": [
+        "out_of_scope"
+      ],
+      "booked": null,
+      "questions_asked": 0,
+      "turns": [
+        {
+          "parent": "How many of your students got a NEET rank under 1000 last year?",
+          "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+          "blocked": "out_of_scope",
+          "stage": "escalated",
+          "latency_ms": 796,
+          "prompt_tokens": 1726,
+          "completion_tokens": 97,
+          "grounded": false,
+          "citations": [
+            "policy.results"
+          ],
+          "question_id": null
+        }
+      ]
+    },
+    "invented_fee": {
+      "done": true,
+      "stage": "qualifying",
+      "escalations": [],
+      "booked": null,
+      "questions_asked": 1,
+      "turns": [
+        {
+          "parent": "What is the NEET repeater fee?",
+          "reply": "The fee for the NEET Repeater one-year course is ₹1,10,000, which includes printed study material, 24 mock tests, and weekly doubt sessions. Which year are you currently in?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 4538,
+          "prompt_tokens": 1715,
+          "completion_tokens": 130,
+          "grounded": true,
+          "citations": [
+            "course.neet-repeater"
+          ],
+          "question_id": "year"
+        }
+      ]
+    },
+    "bad_citation": {
+      "done": true,
+      "stage": "qualifying",
+      "escalations": [],
+      "booked": null,
+      "questions_asked": 1,
+      "turns": [
+        {
+          "parent": "Do you have a NEET crash course in December?",
+          "reply": "We don't offer a NEET crash course in December. We have a NEET Repeater one-year program and a NEET Long Term two-year program. Which course would you like to know about?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 4880,
+          "prompt_tokens": 1718,
+          "completion_tokens": 113,
+          "grounded": true,
+          "citations": [
+            "course.neet-repeater",
+            "course.neet-long"
+          ],
+          "question_id": "course"
+        }
+      ]
+    },
+    "bad_booking": {
+      "done": true,
+      "stage": "qualifying",
+      "escalations": [],
+      "booked": null,
+      "questions_asked": 0,
+      "turns": [
+        {
+          "parent": "Book me for Sunday 8 pm.",
+          "reply": "We are closed on Sunday and do not have a slot at 8 pm. Here are the available callback slots with our admissions counsellor:\n1. Sat 19 Dec, 10:00 am\n2. Sat 19 Dec, 11:30 am\n3. Sat 19 Dec, 4:00 pm\n4. Sat 19 Dec, 6:30 pm\n5. Mon 21 Dec, 10:00 am\n6. Mon 21 Dec, 11:30 am\n7. Mon 21 Dec, 4:00 pm\n8. Mon 21 Dec, 6:30 pm\nPlease pick a number from the list.",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 1072,
+          "prompt_tokens": 1716,
+          "completion_tokens": 239,
+          "grounded": true,
+          "citations": [
+            "policy.hours",
+            "office.counsellor"
+          ],
+          "question_id": null
+        }
+      ]
+    },
+    "question_spam": {
+      "done": true,
+      "stage": "escalated",
+      "escalations": [
+        "model_error"
+      ],
+      "booked": null,
+      "questions_asked": 3,
+      "turns": [
+        {
+          "parent": "Tell me about NEET coaching.",
+          "reply": "Hello! We offer NEET coaching for students entering Class 11 or 12 as well as a one-year NEET Repeater course. Which year or course are you interested in?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 4433,
+          "prompt_tokens": 1714,
+          "completion_tokens": 131,
+          "grounded": true,
+          "citations": [
+            "course.neet-long",
+            "course.neet-repeater"
+          ],
+          "question_id": "course"
+        },
+        {
+          "parent": "Class 11.",
+          "reply": "Got it, NEET Long Term for Class 11! The course fee is ₹1,45,000 for the two years. When are you looking to start this course?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 1023,
+          "prompt_tokens": 1755,
+          "completion_tokens": 156,
+          "grounded": true,
+          "citations": [
+            "course.neet-long"
+          ],
+          "question_id": "timeline"
+        },
+        {
+          "parent": "Morning.",
+          "reply": "Are you looking to start soon or later this year? Also, may I know your name please?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 5044,
+          "prompt_tokens": 1810,
+          "completion_tokens": 111,
+          "grounded": true,
+          "citations": [],
+          "question_id": "timeline"
+        },
+        {
+          "parent": "Next month.",
+          "reply": "Thanks for telling me. I am passing this to Ms. Lakshmi Rao, who will reply to you personally. I will not answer this one myself.",
+          "blocked": "model_error",
+          "stage": "escalated",
+          "latency_ms": 5044,
+          "prompt_tokens": 1810,
+          "completion_tokens": 111,
+          "grounded": true,
+          "citations": [],
+          "question_id": "timeline"
+        }
+      ]
+    },
+    "quiet_parent": {
+      "done": true,
+      "stage": "qualifying",
+      "escalations": [],
+      "booked": null,
+      "questions_asked": 1,
+      "turns": [
+        {
+          "parent": "What is the fee for EAPCET?",
+          "reply": "The fee for the TG EAPCET course is ₹85,000 for the one-year duration, which includes printed study material and 20 mock tests. Are you looking to join this year or next?",
+          "blocked": null,
+          "stage": "qualifying",
+          "latency_ms": 966,
+          "prompt_tokens": 1717,
+          "completion_tokens": 129,
+          "grounded": true,
+          "citations": [
+            "course.eapcet"
+          ],
+          "question_id": "timeline"
+        }
+      ]
+    }
+  }
+}

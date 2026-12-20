@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-20T15:46:45",
+  "fixture_start": "2026-12-18T23:04:00",
+  "institute": "Sample Academy, Ameerpet",
+  "synthetic": true,
+  "scripts": 16,
+  "turns": 31,
+  "escalations": 10,
+  "bookings": 3,
+  "followups_sent": 6,
+  "events": 230,
+  "leads": 16,
+  "p50_latency_ms": 974,
+  "p95_latency_ms": 1248,
+  "failures": [],
+  "passed": true
+}

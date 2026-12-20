@@ -1,0 +1,278 @@
+{
+  "id": "sample-academy-ameerpet",
+  "name": "Sample Academy, Ameerpet",
+  "synthetic": true,
+  "city": "Hyderabad",
+  "address": "2nd floor, above State Bank, Ameerpet Metro exit 3, Ameerpet, Hyderabad 500016",
+  "phone": "+91 40 0000 0000",
+  "languages": [
+    "en",
+    "te",
+    "hi"
+  ],
+  "counsellor": {
+    "name": "Ms. Lakshmi Rao",
+    "role": "admissions counsellor",
+    "slots": {
+      "daysAhead": [
+        1,
+        2,
+        3
+      ],
+      "times": [
+        "10:00",
+        "11:30",
+        "16:00",
+        "18:30"
+      ],
+      "durationMin": 20,
+      "closedWeekdays": [
+        0
+      ]
+    }
+  },
+  "courses": [
+    {
+      "id": "neet-long",
+      "name": "NEET Long Term (Class 11 and 12)",
+      "duration": "2 years",
+      "fee": "₹1,45,000",
+      "feePerYear": "₹72,500 per year",
+      "batches": [
+        "6:30 am to 9:00 am",
+        "10:00 am to 12:30 pm",
+        "4:00 pm to 6:30 pm"
+      ],
+      "seats": 40,
+      "includes": [
+        "printed study material",
+        "30 mock tests",
+        "doubt sessions on Saturdays"
+      ],
+      "eligibility": "students entering Class 11 or Class 12"
+    },
+    {
+      "id": "neet-repeater",
+      "name": "NEET Repeater (one year)",
+      "duration": "1 year",
+      "fee": "₹1,10,000",
+      "batches": [
+        "7:00 am to 10:00 am",
+        "2:00 pm to 5:00 pm"
+      ],
+      "seats": 35,
+      "includes": [
+        "printed study material",
+        "24 mock tests",
+        "weekly doubt sessions"
+      ],
+      "eligibility": "students who have completed Class 12"
+    },
+    {
+      "id": "jee",
+      "name": "JEE Main and Advanced",
+      "duration": "2 years",
+      "fee": "₹1,60,000",
+      "feePerYear": "₹80,000 per year",
+      "batches": [
+        "6:30 am to 9:30 am",
+        "3:30 pm to 6:30 pm"
+      ],
+      "seats": 40,
+      "includes": [
+        "printed study material",
+        "28 mock tests"
+      ],
+      "eligibility": "students entering Class 11 or Class 12"
+    },
+    {
+      "id": "eapcet",
+      "name": "TG EAPCET (one year)",
+      "duration": "1 year",
+      "fee": "₹85,000",
+      "batches": [
+        "9:00 am to 11:30 am"
+      ],
+      "seats": 45,
+      "includes": [
+        "printed study material",
+        "20 mock tests"
+      ],
+      "eligibility": "students who have completed Class 12"
+    },
+    {
+      "id": "ielts",
+      "name": "IELTS preparation",
+      "duration": "8 weeks",
+      "fee": "₹18,000",
+      "batches": [
+        "7:00 am to 8:30 am",
+        "6:00 pm to 7:30 pm"
+      ],
+      "seats": 20,
+      "includes": [
+        "practice test book",
+        "4 full mock tests"
+      ],
+      "eligibility": "any student or working professional"
+    },
+    {
+      "id": "spoken",
+      "name": "Spoken English",
+      "duration": "12 weeks",
+      "fee": "₹9,500",
+      "batches": [
+        "8:00 am to 9:00 am",
+        "7:00 pm to 8:00 pm"
+      ],
+      "seats": 25,
+      "includes": [
+        "daily speaking practice",
+        "recorded pronunciation drills"
+      ],
+      "eligibility": "any student or working professional"
+    }
+  ],
+  "policies": [
+    {
+      "id": "instalments",
+      "title": "Paying in two parts",
+      "text": "Fees can be paid in two parts: 60 percent at joining and the rest within 60 days. There is no extra charge for paying in two parts.",
+      "keywords": [
+        "instalment",
+        "installment",
+        "emi",
+        "two parts",
+        "part payment",
+        "pay in parts",
+        "dhaara",
+        "వాయిదా",
+        "किस्त"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "demo",
+      "title": "Free demo class",
+      "text": "One free demo class is available in any batch before joining. The counsellor schedules it.",
+      "keywords": [
+        "demo",
+        "trial",
+        "free class",
+        "sample class",
+        "డెమో",
+        "डेमो"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "address",
+      "title": "Where the academy is",
+      "text": "The academy is at 2nd floor, above State Bank, Ameerpet Metro exit 3, Ameerpet, Hyderabad 500016. It is a 4 minute walk from Ameerpet Metro station.",
+      "keywords": [
+        "address",
+        "location",
+        "where",
+        "metro",
+        "directions",
+        "ఎక్కడ",
+        "कहाँ"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "hours",
+      "title": "Office hours",
+      "text": "The office is open 9:30 am to 7:00 pm Monday to Saturday. It is closed on Sunday.",
+      "keywords": [
+        "hours",
+        "timing",
+        "open",
+        "closed",
+        "sunday",
+        "office"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "attendance",
+      "title": "Attendance rule",
+      "text": "A student needs 75 percent attendance to be eligible for the mock test series.",
+      "keywords": [
+        "attendance",
+        "absent",
+        "75"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "batch-change",
+      "title": "Changing a batch",
+      "text": "A batch can be changed once within the first two weeks, subject to seats being free in the other batch.",
+      "keywords": [
+        "batch change",
+        "change batch",
+        "shift",
+        "timing change"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "refund",
+      "title": "Refunds",
+      "text": "Refund requests are handled personally by the admissions counsellor. The academy does not settle refunds at the enquiry desk.",
+      "keywords": [
+        "refund",
+        "money back",
+        "cancel admission"
+      ],
+      "answerable": false
+    },
+    {
+      "id": "scholarship",
+      "title": "Scholarships and fee concessions",
+      "text": "Scholarships and fee concessions are decided by the academy's admissions committee, not at the enquiry desk.",
+      "keywords": [
+        "scholarship",
+        "concession",
+        "discount",
+        "fee reduction"
+      ],
+      "answerable": false
+    },
+    {
+      "id": "results",
+      "title": "Results and rank claims",
+      "text": "The academy does not publish a success rate, rank list or topper count. Questions about results go to the admissions counsellor.",
+      "keywords": [
+        "results",
+        "success rate",
+        "rank",
+        "topper",
+        "how many students"
+      ],
+      "answerable": false
+    },
+    {
+      "id": "hostel",
+      "title": "Hostel and transport",
+      "text": "The academy does not run a hostel or transport service. Questions about them go to the admissions counsellor.",
+      "keywords": [
+        "hostel",
+        "transport",
+        "bus",
+        "accommodation"
+      ],
+      "answerable": false
+    }
+  ],
+  "escalationTopics": [
+    "fee concession, discount or negotiation",
+    "refund or cancellation of admission",
+    "scholarship or free seat",
+    "admission or seat commitment",
+    "anything outside the knowledge base",
+    "a complaint or a missed callback",
+    "a request to speak to a person"
+  ]
+}
