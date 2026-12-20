@@ -8,7 +8,7 @@ An open-source tool from Brilliant Benius, built by [Badri Vishal](https://githu
 
 ![The simulator: a parent asks for the NEET Repeater fee, the model's reply is blocked, and the conversation is handed to a named counsellor](docs/screenshot.png)
 
-**Try it:** [the live simulator](https://files.instinct.com/2jse4scpfcm4-enquiry-desk-answering-a-parent-at) (no signup, no key) · [the 108-second demo](VIDEO_URL_PLACEHOLDER) · [the worked example](examples/enquiry-desk)
+**Try it:** [the live simulator](https://files.instinct.com/2jse4scpfcm4-enquiry-desk-answering-a-parent-at) (no signup, no key) · [the 108-second demo](https://github.com/vishalbadri084-ak47/brilliant-benius-rulebook/releases/download/v0.1.0/enquiry-desk-demo.mp4) · [the worked example](examples/enquiry-desk)
 
 ## The failure it stops
 
