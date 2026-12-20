@@ -1,5 +1,7 @@
 # Rulebook
 
+[![test](https://github.com/vishalbadri084-ak47/brilliant-benius-rulebook/actions/workflows/test.yml/badge.svg)](https://github.com/vishalbadri084-ak47/brilliant-benius-rulebook/actions/workflows/test.yml)
+
 **Guardrails for customer-facing AI agents.** The model writes the words. The code makes the decisions.
 
 Rulebook sits between a language model and a customer. Before the model runs, it catches the messages that have to go to a person. After the model runs, it checks what the model wants to say against what the business has actually published, and holds back anything that is not true.
