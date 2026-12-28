@@ -4,6 +4,7 @@ Notable changes to Rulebook. Versions follow semver; before 1.0, a minor version
 
 ## Unreleased
 
+- **A bare two-digit amount in a sentence about fees used to pass.** `The fee is 50 for one month.` is now checked against the published list. Two-digit dates, times, class numbers and counts are still ignored.
 - A `publish` workflow that publishes over npm trusted publishing (OIDC) and stores no token. It is inert until the package's Trusted Publisher is configured on npmjs.com, which npm only offers after the package exists. The workflow file explains the three values to enter.
 
 ## v0.2.0 — 2026-12-28
