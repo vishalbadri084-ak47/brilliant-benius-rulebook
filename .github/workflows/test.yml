@@ -14,3 +14,14 @@ jobs:
           node-version: '22'
       # No install step: the tests run on Node's own TypeScript support.
       - run: npm test
+
+  typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      # Only the type check needs dependencies (typescript, @types/node).
+      - run: npm install --no-audit --no-fund
+      - run: npm run typecheck
