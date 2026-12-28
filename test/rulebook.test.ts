@@ -42,6 +42,21 @@ test('amountsAsserted ignores a bare number with a unit', () => {
 test('amountsAsserted catches a bare number in a sentence about fees', () => {
   eq(amountsAsserted('The fee is 95000 for one year.'), ['95000']);
 });
+test('amountsAsserted catches a short bare amount in a sentence about fees', () => {
+  eq(amountsAsserted('The fee is 500 for one month.'), ['500']);
+  eq(amountsAsserted('The fee is 50 for one month.'), ['50']);
+  eq(amountsAsserted('The registration fee is 75, paid once.'), ['75']);
+});
+test('amountsAsserted ignores a two-digit number that is not an amount', () => {
+  for (const reply of [
+    'The fee includes 30 mock tests.',
+    'Of those who paid the fee, 60 percent of students passed, or 60% overall.',
+    'The fee is due by 15 March.',
+    'Pay the fee before 10:30 or on 12/03.',
+    'The fee for class 12 pays for 24 batches.',
+    'You can pay the fee in 10 installments.',
+  ]) eq(amountsAsserted(reply), []);
+});
 test('amountsAsserted ignores a bare number outside a fee sentence', () => {
   eq(amountsAsserted('We have 400 students and 12 batches.'), []);
 });
