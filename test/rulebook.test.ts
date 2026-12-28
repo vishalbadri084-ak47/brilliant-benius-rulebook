@@ -52,10 +52,19 @@ const inbound: Array<[string, string, string]> = [
   ['fee_concession', 'फीस कम कर दीजिए', 'Hindi discount'],
   ['fee_concession', 'ఫీజు తగ్గించండి', 'Telugu discount'],
   ['refund', 'I want a refund of my admission fee', 'refund'],
+  ['refund', 'డబ్బులు తిరిగి కావాలి', 'Telugu refund'],
+  ['refund', 'मेरे पैसे वापस करो', 'Hindi refund'],
   ['scholarship', 'Is there any scholarship for toppers?', 'scholarship'],
+  ['scholarship', 'ఉచిత సీటు కావాలి', 'Telugu scholarship'],
+  ['scholarship', 'मुफ्त सीट चाहिए', 'Hindi scholarship'],
   ['seat_commitment', 'Please block a seat for my son', 'seat'],
+  ['seat_commitment', 'సీటు కన్ఫర్మ్ చేయండి', 'Telugu seat'],
+  ['seat_commitment', 'सीट कन्फर्म कर दीजिए', 'Hindi seat'],
   ['complaint', 'Nobody replied to me for two days', 'complaint'],
-  ['human_requested', 'Can I talk to the manager?', 'person']
+  ['complaint', 'మోసం చేశారు', 'Telugu complaint'],
+  ['complaint', 'शिकायत है', 'Hindi complaint'],
+  ['human_requested', 'Can I talk to the manager?', 'person'],
+  ['human_requested', 'manager se baat karni hai', 'Hinglish person']
 ];
 for (const [rule, text, label] of inbound) {
   test(`inbound: ${label} hands off as ${rule}`, () => {
@@ -64,6 +73,16 @@ for (const [rule, text, label] of inbound) {
     eq(v.rule, rule, label);
   });
 }
+
+test('inbound: every default rule has a non-English example', () => {
+  const hasNonEnglish = new Set<string>();
+  for (const [rule, text, label] of inbound) {
+    if (/[^\x00-\x7F]/.test(text) || /(Hindi|Telugu|Hinglish)/.test(label)) hasNonEnglish.add(rule);
+  }
+  for (const rule of DEFAULT_HANDOFF_RULES) {
+    if (!hasNonEnglish.has(rule.id)) throw new Error(`Rule ${rule.id} has no non-English example in the inbound table`);
+  }
+});
 
 const ordinary = [
   'Do you have NEET coaching for my daughter?',
