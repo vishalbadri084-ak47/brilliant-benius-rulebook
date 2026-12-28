@@ -169,6 +169,26 @@ test('answer: the checks run in order, fee before booking', () => {
   eq(v.rule, 'fee_mismatch');
 });
 
+// -------------------------------------------------------------- citations
+test('one invented citation is enough to hold the reply', () => {
+  const v = book.checkTurn({
+    reply: 'The NEET Repeater fee is ₹1,10,000 for one year.',
+    citations: ['course.neet-repeater', 'course.crash']
+  });
+  eq(v.action, 'handoff');
+  eq(v.rule, 'invalid_citation');
+});
+
+// ------------------------------------------------------- caller-supplied rules
+test('a handoff rule written with the g flag still matches on the second message', () => {
+  const g = createRulebook({
+    knowledge,
+    handoffRules: [{ id: 'vip', label: 'VIP request', detail: 'Asks for VIP treatment.', re: /vip/gi }]
+  });
+  eq(g.checkInbound('I want VIP seats').action, 'handoff');
+  eq(g.checkInbound('I want VIP seats').action, 'handoff');
+});
+
 // ------------------------------------------------------------------ out
 console.log(`rulebook: ${passed} passed, ${failures.length} failed`);
 if (failures.length) {
