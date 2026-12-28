@@ -1,0 +1,53 @@
+name: A topic that should reach a person
+description: A message your agent should never answer itself.
+title: "[topic] "
+labels: ["handoff rule"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A handoff topic is a subject the agent must stop on and give to a person. This template asks for the three things a rule needs: real messages, why a person has to take it, and what the agent must not say.
+
+  - type: input
+    id: topic
+    attributes:
+      label: The topic, in a few words
+      placeholder: "Delivery date commitment"
+    validations:
+      required: true
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Real messages, one per line
+      description: How customers actually type it, in every language you need. Include the misspellings and the Hinglish.
+      placeholder: |
+        When will my order arrive
+        delivery kab hogi
+        డెలివరీ ఎప్పుడు
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why a person has to take this one
+      description: What goes wrong if the agent answers it. A promise it cannot keep, a price it should not quote, a complaint it cannot resolve.
+    validations:
+      required: true
+
+  - type: textarea
+    id: mustnotsay
+    attributes:
+      label: What the agent must not say
+      description: The sentences that must never leave. This is what the rule is really protecting.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: synthetic
+    attributes:
+      label: Before you send
+      options:
+        - label: These examples contain no real customer message, phone number or name.
+          required: true

@@ -1,0 +1,82 @@
+name: A wrong verdict
+description: The layer let something through, or held back something it should have sent.
+title: "[wrong verdict] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sending a case. The two things that make this fixable in minutes are the message as the customer typed it, and what should have happened instead.
+
+        If this could be exploited in a deployment, do not open it here: use the Security tab, then Report a vulnerability.
+
+  - type: textarea
+    id: message
+    attributes:
+      label: The message or the reply
+      description: The customer's message as typed, or the reply the model proposed. Keep the language, spelling and emoji.
+      placeholder: "The NEET Repeater fee is ₹95,000 for one year."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened
+      description: Which verdict you expected, and why.
+      placeholder: "fee_mismatch, because ₹95,000 is not on the published list. It was sent instead."
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: The verdict you got, and the rule it came back with, if any.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Smallest reproduction
+      description: The config and the call. A failing test is even better.
+      render: ts
+      placeholder: |
+        const book = createRulebook({ knowledge: { ids: ['course.neet-repeater'], amounts: ['110000'] } });
+        book.checkTurn({ reply: 'The NEET Repeater fee is ₹95,000 for one year.', citations: ['course.neet-repeater'] });
+    validations:
+      required: false
+
+  - type: dropdown
+    id: check
+    attributes:
+      label: Which part
+      options:
+        - Not sure
+        - A handoff rule (before the model)
+        - Grounding or citations
+        - The money check
+        - Booking slots
+        - The question budget
+        - The example (Enquiry Desk)
+        - Something else
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version and Node version
+      description: The release or commit you ran, and `node --version`.
+      placeholder: "v0.2.0, Node 22.18.0"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: synthetic
+    attributes:
+      label: Before you send
+      options:
+        - label: This contains no real customer message, phone number, name or key.
+          required: true
