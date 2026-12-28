@@ -16,3 +16,6 @@ secrets*
 
 # note: examples/enquiry-desk/out/ is committed on purpose. It is the fixture
 # run's own output, which is what makes the claims in the README checkable.
+
+# build output (npm ships it; git does not need it)
+dist/

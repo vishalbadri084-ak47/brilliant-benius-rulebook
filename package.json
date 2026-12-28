@@ -1,6 +1,6 @@
 {
   "name": "brilliant-benius-rulebook",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Guardrails for customer-facing AI agents: stops invented prices and hands the conversation to a named human.",
   "license": "MIT",
   "author": "Badri Vishal (Brilliant Benius)",
@@ -8,15 +8,32 @@
   "engines": {
     "node": ">=22.18.0"
   },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
   "scripts": {
     "test": "node test/rulebook.test.ts && node examples/enquiry-desk/test/run.ts",
     "test:rulebook": "node test/rulebook.test.ts",
     "test:example": "node examples/enquiry-desk/test/run.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm test && npm run typecheck && npm run build",
+    "build": "tsc -p tsconfig.build.json && node scripts/rewrite-dts.mjs"
   },
-  "files": [
-    "src/rulebook"
-  ],
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5"
+  },
   "keywords": [
     "ai-agents",
     "guardrails",
@@ -29,6 +46,9 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/vishalbadri084-ak47/brilliant-benius-rulebook.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vishalbadri084-ak47/brilliant-benius-rulebook/issues"
   },
   "homepage": "https://github.com/vishalbadri084-ak47/brilliant-benius-rulebook#readme"
 }
