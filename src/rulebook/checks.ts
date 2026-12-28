@@ -45,8 +45,9 @@ export function checkTurn(config: RulebookConfig, proposal: Proposal, state: Tur
   const citations = proposal.citations || [];
   if (citations.length) {
     const known = new Set(config.knowledge.ids);
-    if (!citations.some((id) => known.has(id))) {
-      return handoff('invalid_citation', `The reply cited ${citations.join(', ')}, which is not in the knowledge base.`);
+    const unknown = citations.filter((id) => !known.has(id));
+    if (unknown.length) {
+      return handoff('invalid_citation', `The reply cited ${unknown.join(', ')}, which is not in the knowledge base.`);
     }
   }
 

@@ -58,6 +58,10 @@ export interface HandoffHit {
 /** First matching rule wins. Returns null when nothing matches. */
 export function matchHandoff(text: string, rules: HandoffRule[] = DEFAULT_HANDOFF_RULES): HandoffHit | null {
   for (const rule of rules) {
+    // A caller's rule may be written with /g or /y, and those keep lastIndex
+    // between calls: the second message through the same rule would start
+    // halfway down the string and miss. Reset before every match.
+    rule.re.lastIndex = 0;
     const m = rule.re.exec(text);
     if (m) return { rule: rule.id, label: rule.label, detail: rule.detail, matched: m[0] };
   }
