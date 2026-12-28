@@ -7,7 +7,7 @@ const root = new URL('..', import.meta.url).pathname;
 const apiKey = fs.readFileSync(process.env.GEMINI_KEY_FILE || '', 'utf8').trim();
 const institute: Institute = JSON.parse(fs.readFileSync(root + 'fixture/institute.json', 'utf8'));
 const fixture = JSON.parse(fs.readFileSync(root + 'fixture/conversations.json', 'utf8'));
-const ids = (process.argv.find((a) => a.startsWith('--ids=')) || '').slice(6).split(',');
+const ids = (process.argv.find((a: string) => a.startsWith('--ids=')) || '').slice(6).split(',');
 const gem = new GeminiModel(apiKey, 'gemini-2.5-flash');
 const logging = {
   name: 'probe',

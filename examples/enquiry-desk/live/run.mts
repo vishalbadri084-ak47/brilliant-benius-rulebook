@@ -10,7 +10,7 @@ import type { Institute } from '../src/types.ts';
 
 const root = new URL('..', import.meta.url).pathname;
 const arg = (name: string, fallback: string) => {
-  const hit = process.argv.find((a) => a.startsWith('--' + name + '='));
+  const hit = process.argv.find((a: string) => a.startsWith('--' + name + '='));
   return hit ? hit.split('=').slice(1).join('=') : fallback;
 };
 const budget = Number(arg('budget', '95'));
