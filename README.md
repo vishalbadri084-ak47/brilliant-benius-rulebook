@@ -45,9 +45,14 @@ The second run ends with 3 callbacks booked, 10 conversations handed to a human,
 
 ## Use it in your own agent
 
+```bash
+npm install github:vishalbadri084-ak47/brilliant-benius-rulebook
+```
+
+Not on npm yet. Installing from GitHub builds the package on install, and needs Node 22.18 or newer. In a clone, import `./src/rulebook/index.ts` instead.
+
 ```ts
 import { createRulebook } from 'brilliant-benius-rulebook';
-// Not on npm yet. Until it is, in a clone, import './src/rulebook/index.ts' instead.
 
 const rulebook = createRulebook({
   knowledge: { ids: kb.map((e) => e.id), amounts: kb.flatMap((e) => e.amounts) },

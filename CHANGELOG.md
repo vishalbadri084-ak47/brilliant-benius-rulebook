@@ -18,6 +18,7 @@ The maintainer release. The layer is stricter about citations, the type check ru
 - `main`, `types` and `exports` in `package.json` point at `dist/`, so the layer can be imported as `brilliant-benius-rulebook` instead of by file path.
 - A `typecheck` job in CI beside the test job. The test job still installs nothing.
 - A build (`npm run build`): `tsc` emits `dist/*.js` and `dist/*.d.ts`, and a small script rewrites the `.ts` import specifiers in the declarations so a TypeScript consumer can resolve them. `prepublishOnly` runs the tests, the type check and the build.
+- A `prepare` script, so the package can be installed straight from GitHub today: `npm install github:vishalbadri084-ak47/brilliant-benius-rulebook` builds `dist/` on install.
 - `CONTRIBUTING.md`, two issue templates (a wrong verdict, a missing handoff topic), and this changelog.
 - Two tests: one invented citation beside a real one, and a `/g` rule matched twice in a row.
 
@@ -28,7 +29,7 @@ The maintainer release. The layer is stricter about citations, the type check ru
 
 ### Known limits
 
-- Not published to npm yet. The package is ready to publish; nothing has been pushed to a registry.
+- Not published to npm yet. Installing from GitHub works; nothing has been pushed to a registry.
 - Node 22.18 or newer to run the tests in a clone, since they run the TypeScript directly. A consumer installs the compiled `dist/` and does not need that.
 
 ## v0.1.0 — 2026-12-20
