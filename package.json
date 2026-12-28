@@ -27,8 +27,9 @@
     "test:rulebook": "node test/rulebook.test.ts",
     "test:example": "node examples/enquiry-desk/test/run.ts",
     "typecheck": "tsc --noEmit",
-    "prepublishOnly": "npm test && npm run typecheck && npm run build",
-    "build": "tsc -p tsconfig.build.json && node scripts/rewrite-dts.mjs"
+    "build": "tsc -p tsconfig.build.json && node scripts/rewrite-dts.mjs",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm test && npm run typecheck && npm run build"
   },
   "devDependencies": {
     "@types/node": "^22",
