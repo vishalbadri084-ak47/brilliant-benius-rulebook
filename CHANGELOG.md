@@ -2,6 +2,10 @@
 
 Notable changes to Rulebook. Versions follow semver; before 1.0, a minor version may change behaviour.
 
+## Unreleased
+
+- A `publish` workflow that publishes over npm trusted publishing (OIDC) and stores no token. It is inert until the package's Trusted Publisher is configured on npmjs.com, which npm only offers after the package exists. The workflow file explains the three values to enter.
+
 ## v0.2.0 — 2026-12-28
 
 The maintainer release. The layer is stricter about citations, the type check runs in CI, and the package is shaped so it can be installed rather than cloned.
